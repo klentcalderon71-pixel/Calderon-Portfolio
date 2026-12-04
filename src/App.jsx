@@ -1,3 +1,4 @@
+
 import { useState, useEffect, useRef } from "react";
 import { flushSync } from "react-dom";
 import "./App.css";
@@ -8,7 +9,7 @@ const profile = {
   role: "Front-end developer & UI designer.",
   intro: "I build clean, responsive websites and the interfaces behind them.",
   email: "klentcalderon71@gmail.com",
-  resume: "Resume.pdf",
+  resume: "/Resume.png",
   about:
     "I'm Klent Vaness V. Calderon, a front-end developer and UI designer who turns rough ideas into sites that feel simple to use, from the Figma prototype to the last line of CSS. I'm a Bachelor of Science in Information Technology student at Holy Cross of Davao College.",
   facts: [
@@ -394,7 +395,6 @@ function App() {
           <button className="ar next" onClick={next} aria-label="Next project">→</button>
 
           {projects.map((p, i) => {
-            // shortest distance around the loop, so cards sit on both sides
             let o = i - cur;
             if (o > n / 2) o -= n;
             if (o < -n / 2) o += n;
